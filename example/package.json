@@ -26,6 +26,11 @@
     "metro-react-native-babel-preset": "^0.56.0",
     "react-test-renderer": "16.9.0"
   },
+  "resolutions": {
+    "logkitty": "^0.7.1",
+    "shell-quote": "^1.8.4",
+    "tar": "^7.5.19"
+  },
   "jest": {
     "preset": "react-native"
   }
