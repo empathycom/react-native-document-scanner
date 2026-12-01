@@ -80,6 +80,12 @@
     "typescript": "^3.5.2",
     "semantic-release": "^15.13.24"
   },
+  "resolutions": {
+    "**/optimist/minimist": "^1.2.8",
+    "**/release-it/git-url-parse": "^13.1.0",
+    "shell-quote": "^1.8.4",
+    "tar": "^7.5.19"
+  },
   "peerDependencies": {
     "react": "*",
     "react-native": "*"
